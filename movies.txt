@@ -2318,6 +2318,7 @@
 2025	Titan: The OceanGate Disaster							***
 2025	Good Luck Have Fun Don't Die							***
 2025	Normal										**
+2025	It Ends
 2026	The Pitt: Season 2								*****
 2026	Project Hail Mary
 2026	Backrooms									***
